@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Table | Chillout Bamboo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo-image" aria-label="Chillout Bamboo Hampi"><img src="assets/logo.png"
+                alt="Chillout Bamboo Restaurant Hampi"></a>
+        <nav><a href="index.html">Home</a><a href="menu.html">Menu</a><a class="active" href="booking.html">Book
+                Table</a><a href="gallery.html">Gallery</a></nav>
+        <a href="booking.html" class="nav-btn">Reserve</a>
+    </header>
+    <main class="booking-page">
+        <div class="booking-box">
+            <div class="booking-intro">
+                <p class="eyebrow">RESERVE YOUR EXPERIENCE</p>
+                <h1>Your table <em>awaits.</em></h1>
+                <p>Make your evening special at Chillout Bamboo Hampi.</p>
+            </div>
+            <form id="bookingForm" novalidate>
+                <div class="input-group"><label for="customer_name">Name</label><input id="customer_name" type="text"
+                        name="customer_name" maxlength="100" placeholder="Your full name" required></div>
+                <div class="input-group"><label for="phone">Phone</label><input id="phone" type="tel" name="phone"
+                        maxlength="20" placeholder="+91 XXXXX XXXXX" required></div>
+                <div class="input-group"><label for="email">Email</label><input id="email" type="email" name="email"
+                        maxlength="150" placeholder="your@email.com"></div>
+                <div class="input-group"><label for="guests">Guests</label><select id="guests" name="guests" required>
+                        <option value="">Select guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6+ Guests</option>
+                    </select></div>
+                <div class="input-group"><label for="booking_date">Date</label><input id="booking_date" type="date"
+                        name="booking_date" required></div>
+                <div class="input-group"><label for="booking_time">Time</label><input id="booking_time" type="time"
+                        name="booking_time" required></div>
+                <div class="input-group full"><label for="special_request">Special Request</label><textarea
+                        id="special_request" name="special_request" maxlength="500"
+                        placeholder="Birthday, anniversary, seating preference..."></textarea></div>
+                <button type="submit" class="gold-btn full">Confirm Reservation</button>
+                <p id="bookingMsg" class="form-message" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <h2>CHILLOUT <span>BAMBOO</span></h2>
+        <p>Be Happy In Hampi 🌿</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
